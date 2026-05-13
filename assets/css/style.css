@@ -2,17 +2,21 @@
 body {
   font-family: "Inter", sans-serif;
 }
+
 .navbar-logo {
   width: 109px;
 }
+
 .navbar-nav {
   gap: 50px;
   align-items: center;
 }
+
 .nav-link {
   color: #262a2e;
   font-size: 14px;
 }
+
 .nav-item select {
   border: none;
   font-size: 14px;
@@ -25,6 +29,7 @@ body {
   color: #fff !important;
   font-size: 14px;
 }
+
 .product-menu-box {
   position: relative;
   list-style: none;
@@ -88,25 +93,31 @@ body {
 .product-menu-box:hover .product-btn i {
   transform: rotate(180deg);
 }
+
 /* Product-section */
 .product {
   background-image: url(../images/pipe-bg.png);
   height: auto;
   padding: 20px;
 }
+
 .product-one {
   gap: 10px;
 }
+
 .product-one p {
   color: #4d545c;
   font-size: 14px;
 }
+
 .product-one h6 {
   font-size: 14px;
 }
+
 .product-one i {
   font-size: 12px;
 }
+
 .pipe-img {
   border-radius: 24px;
   border: 3px solid #fff;
@@ -140,7 +151,107 @@ body {
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-50%);
   }
+}
+
+.bsi {
+  background-color: #fff;
+  padding: 10px;
+  gap: 10px;
+  border: 1px solid #E1E3E8;
+  border-radius: 6px;
+}
+
+.bsi h6 {
+  color: #4B5563;
+  font-size: 14px;
+}
+.premium {
+  font-size: 56px;
+  font-weight: 700;
+  color: #111827;
+}
+.list ul{
+  list-style: none;
+  padding: 0;
+}
+.list ul li{
+  display: flex;
+  color: #0D0D0D;
+  font-size: 14px;
+  font-weight: 400;
+  padding: 6px;
+  gap: 16px;
+}
+.list img{
+  height: 20px;
+  width: 20px;
+}
+.price-card{
+  padding: 16px 20px 16px 20px;
+    background-color: #fff;
+    border: 1px solid #CFD1D4;
+    border-radius: 10px;
+}
+.price-card p{
+  font-size: 14px;
+    color: #6A7077;
+    font-weight: 400;
+}
+.price-card h4{
+  font-size: 20px;
+  color: #0D0D0D;
+  font-weight: 600;
+}
+.shipping{
+      padding: 6px 12px 6px 12px;
+    background-color: #FEF3C7;
+    border-radius: 6px;
+}
+.shipping p{
+   color: #92400E !important;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+.certi{
+   padding: 6px 12px 6px 12px;
+    background-color: #F3F4F6;
+    border-radius: 6px;
+}
+.certi p{
+   color: #0D0D0D;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+}
+.quote-btn{
+  padding: 16px 24px 16px 24px;
+    background-color: #2B3990;
+        border-radius: 12px;
+    font-size: 16px;
+    color: #fff;
+    font-weight: 500;
+}
+.quote-btn:hover{
+    background-color: #2B3990;  
+    color: #fff;
+}
+.view-btn{
+   padding: 16px 24px 16px 24px;
+   border: 1px solid #2B3990;
+        border-radius: 12px;
+    font-size: 16px;
+  color: #262A2E;
+}
+.view-btn:hover{
+  border: 1px solid #2B3990;
+}
+.trusted{
+  font-size: 16px;
+  color: #878B94;
+  font-weight: 500;
 }
