@@ -1,0 +1,146 @@
+/* KKKKKK */
+body {
+  font-family: "Inter", sans-serif;
+}
+.navbar-logo {
+  width: 109px;
+}
+.navbar-nav {
+  gap: 50px;
+  align-items: center;
+}
+.nav-link {
+  color: #262a2e;
+  font-size: 14px;
+}
+.nav-item select {
+  border: none;
+  font-size: 14px;
+}
+
+.contact-btn a {
+  padding: 12px 16px 12px 16px;
+  background-color: #2b3990;
+  border-radius: 10px;
+  color: #fff !important;
+  font-size: 14px;
+}
+.product-menu-box {
+  position: relative;
+  list-style: none;
+}
+
+.product-btn {
+  border: none;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #262a2e;
+  font-size: 14px;
+}
+
+.product-btn i {
+  transition: 0.3s;
+  font-size: 13px;
+}
+
+.product-menu-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  min-width: 220px;
+  padding: 10px 0;
+  margin-top: 12px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+.product-menu-list li {
+  list-style: none;
+}
+
+.product-menu-list li a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.product-menu-list li a:hover {
+  background: #f5f5f5;
+}
+
+.product-menu-box:hover .product-menu-list {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.product-menu-box:hover .product-btn i {
+  transform: rotate(180deg);
+}
+/* Product-section */
+.product {
+  background-image: url(../images/pipe-bg.png);
+  height: auto;
+  padding: 20px;
+}
+.product-one {
+  gap: 10px;
+}
+.product-one p {
+  color: #4d545c;
+  font-size: 14px;
+}
+.product-one h6 {
+  font-size: 14px;
+}
+.product-one i {
+  font-size: 12px;
+}
+.pipe-img {
+  border-radius: 24px;
+  border: 3px solid #fff;
+  box-shadow: 0px 0px 40px 8px rgba(88, 92, 95, 0.2);
+}
+
+.white-box-container {
+  display: flex;
+  gap: 15px;
+  overflow: hidden;
+  margin-top: 25px;
+  position: relative;
+}
+
+.white-box-track {
+  display: flex;
+  gap: 15px;
+  animation: smoothSlide 10s linear infinite;
+}
+
+.white-box {
+  min-width: 80px;
+  height: 80px;
+  background: #fff;
+  border: 1px solid #cfd1d4;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+@keyframes smoothSlide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
