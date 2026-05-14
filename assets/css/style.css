@@ -98,7 +98,7 @@ body {
 .product {
   background-image: url(../images/pipe-bg.png);
   height: auto;
-  padding: 20px;
+  padding: 20px 0px 60px 0px;
 }
 
 .product-one {
@@ -122,6 +122,7 @@ body {
   border-radius: 24px;
   border: 3px solid #fff;
   box-shadow: 0px 0px 40px 8px rgba(88, 92, 95, 0.2);
+  height: 570px;
 }
 
 .white-box-container {
@@ -161,97 +162,183 @@ body {
   background-color: #fff;
   padding: 10px;
   gap: 10px;
-  border: 1px solid #E1E3E8;
+  border: 1px solid #e1e3e8;
   border-radius: 6px;
 }
 
 .bsi h6 {
-  color: #4B5563;
+  color: #4b5563;
   font-size: 14px;
 }
 .premium {
-  font-size: 56px;
+  font-size: 53px;
   font-weight: 700;
   color: #111827;
 }
-.list ul{
+.list ul {
   list-style: none;
   padding: 0;
 }
-.list ul li{
+.list ul li {
   display: flex;
-  color: #0D0D0D;
+  color: #0d0d0d;
   font-size: 14px;
   font-weight: 400;
   padding: 6px;
   gap: 16px;
 }
-.list img{
+.list img {
   height: 20px;
   width: 20px;
 }
-.price-card{
+.price-card {
   padding: 16px 20px 16px 20px;
-    background-color: #fff;
-    border: 1px solid #CFD1D4;
-    border-radius: 10px;
+  background-color: #fff;
+  border: 1px solid #cfd1d4;
+  border-radius: 10px;
 }
-.price-card p{
+.price-card p {
   font-size: 14px;
-    color: #6A7077;
-    font-weight: 400;
+  color: #6a7077;
+  font-weight: 400;
 }
-.price-card h4{
+.price-card h4 {
   font-size: 20px;
-  color: #0D0D0D;
+  color: #0d0d0d;
   font-weight: 600;
 }
-.shipping{
-      padding: 6px 12px 6px 12px;
-    background-color: #FEF3C7;
-    border-radius: 6px;
+.shipping {
+  padding: 6px 12px 6px 12px;
+  background-color: #fef3c7;
+  border-radius: 6px;
 }
-.shipping p{
-   color: #92400E !important;
-    font-size: 14px;
-    font-weight: 500;
-    margin: 0;
-}
-.certi{
-   padding: 6px 12px 6px 12px;
-    background-color: #F3F4F6;
-    border-radius: 6px;
-}
-.certi p{
-   color: #0D0D0D;
-    font-size: 14px;
-    font-weight: 500;
-    margin: 0;
-}
-.quote-btn{
-  padding: 16px 24px 16px 24px;
-    background-color: #2B3990;
-        border-radius: 12px;
-    font-size: 16px;
-    color: #fff;
-    font-weight: 500;
-}
-.quote-btn:hover{
-    background-color: #2B3990;  
-    color: #fff;
-}
-.view-btn{
-   padding: 16px 24px 16px 24px;
-   border: 1px solid #2B3990;
-        border-radius: 12px;
-    font-size: 16px;
-  color: #262A2E;
-}
-.view-btn:hover{
-  border: 1px solid #2B3990;
-}
-.trusted{
-  font-size: 16px;
-  color: #878B94;
+.shipping p {
+  color: #92400e !important;
+  font-size: 14px;
   font-weight: 500;
+  margin: 0;
+}
+.certi {
+  padding: 6px 12px 6px 12px;
+  background-color: #f3f4f6;
+  border-radius: 6px;
+}
+.certi p {
+  color: #0d0d0d;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.quote-btn {
+  padding: 16px 24px 16px 24px;
+  background-color: #2b3990;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+}
+.quote-btn:hover {
+  background-color: #2b3990;
+  color: #fff;
+}
+.view-btn {
+  padding: 16px 24px 16px 24px;
+  border: 1px solid #2b3990;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #262a2e;
+}
+.view-btn:hover {
+  border: 1px solid #2b3990;
+}
+.trusted {
+  font-size: 16px;
+  color: #878b94;
+  font-weight: 500;
+}
+
+.ero-slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.ero-track {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  width: max-content;
+
+  animation: smoothSlide 18s linear infinite;
+}
+
+.ero-item {
+  width: 121px;
+  transition: 0.4s ease;
+}
+
+.ero-item:hover {
+  transform: translateY(-10px);
+}
+
+.ero-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .ero-item {
+    width: 120px;
+    height: 120px;
+    padding: 15px;
+  }
+
+  .ero-track {
+    gap: 15px;
+  }
+}
+.technical {
+  background-color: #111827;
+  padding: 70px 0px 0px 0px;
+}
+.tech h1 {
+  color: #fff;
+  font-size: 48px;
+  font-weight: 700;
+}
+.tech p {
+  font-size: 18px;
+  color: #fff;
+  font-weight: 400;
+}
+.common-padding {
+  border: 1px solid #374151;
+  border-radius: 12px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.common-padding th {
+  padding: 16px 24px 16px 24px;
+  background-color: #374151;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+}
+.common td {
+  padding: 16px 24px 16px 24px;
+  color: #fff;
+  font-size: 16px;
+  background-color: #1f2937;
+}
+.download button {
+  padding: 16px 20px 16px 16px;
+  display: flex;
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  gap: 8px;
+  align-items: center;
 }
