@@ -663,7 +663,7 @@ body {
 }
 
 .arrow-btn:hover {
-  background: #111;
+  background: #0D0D0D;
   color: #fff;
   transform: translateY(-5px);
 }
@@ -1441,7 +1441,7 @@ body {
   outline: none;
   font-size: 15px;
   cursor: pointer;
-  color: #111;
+  color: #0D0D0D;
 }
 
 .phone-input input {
@@ -1449,7 +1449,7 @@ body {
   border: none;
   outline: none;
   font-size: 15px;
-  color: #111;
+  color: #0D0D0D;
   margin: 0;
   border-left: 1px solid #e1e3e8;
   border-radius: 0;
@@ -1566,11 +1566,6 @@ body {
   grid-template-columns: repeat(4, 1fr);
 }
 
-.footer-links h4 {
-  font-size: 18px;
-  margin-bottom: 22px;
-  color: #111;
-}
 
 .footer-links a {
   display: flex;
@@ -1580,6 +1575,7 @@ body {
   transition: 0.3s ease;
   font-size: 14px;
   text-align: center;
+  font-weight: 400s;
 }
 
 .footer-links a:hover {
@@ -1601,9 +1597,10 @@ body {
   transition: 0.4s ease;
 }
 .footer-links h4 {
-  font-size: 22px;
+  font-size: 12px;
   margin-bottom: 25px;
-  color: #111;
+  color: #0D0D0D;
+  font-weight: 600;
 }
 
 .contact-item {
@@ -1626,8 +1623,8 @@ body {
 /* Text */
 .contact-item p,
 .contact-item span {
-  color: #535a61;
-  font-size: 14px;
+  color: #535A61;
+  font-size: 12px;
   line-height: 1.8;
   margin: 0;
   transition: 0.4s ease;
